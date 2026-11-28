@@ -246,7 +246,7 @@ function ThemeSection() {
   );
 }
 
-function BackupSection() {
+export function BackupSection() {
   const s = useSyncStatus();
   const synced = s.kind !== "off" && s.kind !== "locked"; // this device holds the sync key
   const [note, setNote] = useState("");

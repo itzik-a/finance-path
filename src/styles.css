@@ -678,3 +678,13 @@ input[type="date"].text-input, input[type="month"].text-input { -webkit-appearan
 
 /* Theme picker in settings (components/ThemePicker.tsx) */
 .theme-seg { justify-self: start; }
+
+/* ---------- Moved to Knowledge Hub (the last release) ---------- */
+.moved { display: grid; gap: 16px; justify-items: center; text-align: center; max-width: 520px; margin: 0 auto; padding: calc(48px + env(safe-area-inset-top)) 20px calc(32px + env(safe-area-inset-bottom)); }
+.moved img { border-radius: 14px; }
+.moved .muted { text-wrap: pretty; }
+.moved .btn { justify-self: center; }
+.moved-card { width: 100%; text-align: start; margin-top: 8px; }
+.moved-card .dlg-section:first-of-type { border-top: 0; padding-top: 0; }
+.moved-card .dlg-actions.row { grid-template-columns: 1fr; }
+.moved-card .dlg-actions.row > .btn.ghost { display: none; } /* Import: nothing here to import into any more */
